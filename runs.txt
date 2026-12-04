@@ -5,13 +5,12 @@ Rime / Shifting-Sands / interactions=0
 Rime / Dusty-Depths / any interactions
 Rime / Glacial-Gorge-Hard / any interactions
 Rime / Vicious-Valley-Hard / interactions=0
-Rime / Humongous-Hollow-Hard / any interactions
+Rime / Humongous-Hollow-Hard / interactions=1
 Rime / Elite-Expanse-Hard / interactions=0
 Rime / Quiet-Quarry-Hard / interactions=0
 Rime / Frozen-Fjord-Hard / interactions=0
 Rime / Restless-Ridge-Hard / interactions=0
 Rime / Toxic-Territory-Hard / interactions=0
-Rime / Magnetic-Monopole-Hard / interactions=1
 Rime / Burning-Bunker-Hard / interactions=0
 Rime / Grand-Garden-Hard / interactions=0
 Rime / Cyber-Castle-Hard / any interactions
@@ -46,7 +45,6 @@ Morfe / Vast-Void / any interactions
 Morfe / Pristine-Purgatory / interactions=0
 Morfe / Sparkling-Shrine / any interactions
 Morfe / Sparkling-Shrine-Hard / any interactions
-Aurora / Peculiar-Pyramid-Hard / interactions=0
 Aurora / Shifting-Sands / interactions=0
 Aurora / Dusty-Depths / interactions=0
 Aurora / Wacky-Wonderland-Hard / interactions=0
@@ -91,7 +89,6 @@ Brute / Pristine-Purgatory / interactions=0
 Brute / Sparkling-Shrine / any interactions
 Brute / Sparkling-Shrine-Hard / any interactions
 Nexus / Catastrophic-Core / interactions=0
-Nexus / Peculiar-Pyramid-Hard / interactions=0
 Nexus / Shifting-Sands / interactions=0
 Nexus / Dusty-Depths / interactions=0
 Nexus / Wacky-Wonderland-Hard / interactions=0
@@ -106,7 +103,7 @@ Nexus / Frozen-Fjord / interactions=0
 Nexus / Frozen-Fjord-Hard / interactions=0
 Nexus / Restless-Ridge-Hard / interactions=0
 Nexus / Toxic-Territory-Hard / any interactions
-Nexus / Magnetic-Monopole-Hard / any interactions
+Nexus / Magnetic-Monopole-Hard / interactions=0
 Nexus / Burning-Bunker-Hard / interactions=0
 Nexus / Cyber-Castle-Hard / any interactions
 Nexus / Lonely-Laboratory / any interactions
@@ -182,7 +179,7 @@ Jolt / Infinite-Inferno / interactions=0
 Jolt / Terrifying-Temple / interactions=0
 Jolt / Ancient-Abyss / any interactions
 Jolt / Vast-Void / any interactions
-Jolt / Pristine-Purgatory / any interactions
+Jolt / Pristine-Purgatory / interactions=0
 Jolt / Sparkling-Shrine / any interactions
 Jolt / Sparkling-Shrine-Hard / any interactions
 Ghoul / Dusty-Depths / interactions=0
@@ -195,7 +192,6 @@ Ghoul / Dangerous-District-Hard / interactions=0
 Ghoul / Quiet-Quarry-Hard / interactions=0
 Ghoul / Frozen-Fjord-Hard / interactions=0
 Ghoul / Restless-Ridge-Hard / interactions=0
-Ghoul / Magnetic-Monopole-Hard / interactions=0
 Ghoul / Grand-Garden-Hard / interactions=0
 Ghoul / Cyber-Castle / interactions=0
 Ghoul / Cyber-Castle-Hard / interactions=0
@@ -203,7 +199,7 @@ Ghoul / Lonely-Laboratory / interactions=0
 Ghoul / Infinite-Inferno / interactions=0
 Ghoul / Ancient-Abyss / interactions=0
 Ghoul / Vast-Void / any interactions
-Ghoul / Pristine-Purgatory / any interactions
+Ghoul / Pristine-Purgatory / interactions=0
 Ghoul / Sparkling-Shrine / interactions=0
 Ghoul / Sparkling-Shrine-Hard / any interactions
 Cent / Toxic-Territory-Hard / interactions=0
@@ -229,7 +225,7 @@ Jötunn / Lonely-Laboratory / interactions=0
 Jötunn / Infinite-Inferno / interactions=0
 Jötunn / Ancient-Abyss / any interactions
 Jötunn / Vast-Void / any interactions
-Jötunn / Pristine-Purgatory / any interactions
+Jötunn / Pristine-Purgatory / interactions=0
 Jötunn / Sparkling-Shrine / interactions=0
 Jötunn / Sparkling-Shrine-Hard / any interactions
 Candy / Glacial-Gorge-Hard / interactions=0
@@ -333,7 +329,7 @@ Stella / Infinite-Inferno / interactions=0
 Stella / Terrifying-Temple / interactions=0
 Stella / Ancient-Abyss / interactions=0
 Stella / Vast-Void / any interactions
-Stella / Pristine-Purgatory / any interactions
+Stella / Pristine-Purgatory / interactions=0
 Stella / Sparkling-Shrine / interactions=0
 Stella / Sparkling-Shrine-Hard / any interactions
 Viola / Vast-Void / interactions=0
@@ -370,7 +366,6 @@ Echelon / Frozen-Fjord-Hard / any interactions
 Echelon / Restless-Ridge-Hard / interactions=0
 Echelon / Toxic-Territory-Hard / any interactions
 Echelon / Magnetic-Monopole / interactions=0
-Echelon / Magnetic-Monopole-Hard / interactions=1
 Echelon / Burning-Bunker-Hard / interactions=0
 Echelon / Grand-Garden-Hard / interactions=0
 Echelon / Cyber-Castle-Hard / interactions=0
