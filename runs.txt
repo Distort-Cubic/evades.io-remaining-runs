@@ -82,7 +82,6 @@ Brute / Grand-Garden-Hard / any interactions
 Brute / Cyber-Castle-Hard / interactions=0
 Brute / Lonely-Laboratory / any interactions
 Brute / Infinite-Inferno / interactions=0
-Brute / Terrifying-Temple / interactions=1
 Brute / Ancient-Abyss / interactions=0
 Brute / Vast-Void / any interactions
 Brute / Pristine-Purgatory / interactions=0
@@ -94,7 +93,6 @@ Nexus / Dusty-Depths / interactions=0
 Nexus / Wacky-Wonderland-Hard / interactions=0
 Nexus / Glacial-Gorge-Hard / any interactions
 Nexus / Vicious-Valley-Hard / interactions=0
-Nexus / Humongous-Hollow-Hard / interactions=0
 Nexus / Elite-Expanse-Hard / interactions=0
 Nexus / Dangerous-District-Hard / interactions=1
 Nexus / Quiet-Quarry-Hard / interactions=0
@@ -103,7 +101,6 @@ Nexus / Frozen-Fjord / interactions=0
 Nexus / Frozen-Fjord-Hard / interactions=0
 Nexus / Restless-Ridge-Hard / interactions=0
 Nexus / Toxic-Territory-Hard / any interactions
-Nexus / Magnetic-Monopole-Hard / interactions=0
 Nexus / Burning-Bunker-Hard / interactions=0
 Nexus / Cyber-Castle-Hard / any interactions
 Nexus / Lonely-Laboratory / any interactions
@@ -130,7 +127,6 @@ Euclid / Shifting-Sands / interactions=0
 Euclid / Dusty-Depths / interactions=0
 Euclid / Wacky-Wonderland-Hard / interactions=0
 Euclid / Vicious-Valley-Hard / interactions=0
-Euclid / Humongous-Hollow-Hard / interactions=0
 Euclid / Dangerous-District-Hard / interactions=0
 Euclid / Frozen-Fjord-Hard / interactions=0
 Euclid / Restless-Ridge-Hard / any interactions
@@ -151,7 +147,7 @@ Chrono / Sparkling-Shrine-Hard / any interactions
 Reaper / Catastrophic-Core / interactions=0
 Reaper / Dusty-Depths / interactions=0
 Reaper / Wacky-Wonderland-Hard / any interactions
-Reaper / Humongous-Hollow-Hard / any interactions
+Reaper / Humongous-Hollow-Hard / interactions=1
 Reaper / Dangerous-District-Hard / interactions=0
 Reaper / Ominous-Occult-Hard / interactions=0
 Reaper / Toxic-Territory-Hard / interactions=0
@@ -186,7 +182,6 @@ Ghoul / Dusty-Depths / interactions=0
 Ghoul / Wacky-Wonderland-Hard / interactions=0
 Ghoul / Glacial-Gorge-Hard / interactions=0
 Ghoul / Vicious-Valley-Hard / interactions=0
-Ghoul / Humongous-Hollow-Hard / interactions=0
 Ghoul / Elite-Expanse-Hard / interactions=0
 Ghoul / Dangerous-District-Hard / interactions=0
 Ghoul / Quiet-Quarry-Hard / interactions=0
@@ -208,8 +203,8 @@ Cent / Lonely-Laboratory / interactions=0
 Cent / Vast-Void / any interactions
 Jötunn / Glacial-Gorge-Hard / any interactions
 Jötunn / Vicious-Valley-Hard / interactions=0
-Jötunn / Humongous-Hollow-Hard / any interactions
-Jötunn / Elite-Expanse-Hard / any interactions
+Jötunn / Humongous-Hollow-Hard / interactions=1
+Jötunn / Elite-Expanse-Hard / interactions=0
 Jötunn / Dangerous-District-Hard / interactions=1
 Jötunn / Quiet-Quarry-Hard / any interactions
 Jötunn / Ominous-Occult / interactions=0
@@ -217,7 +212,6 @@ Jötunn / Ominous-Occult-Hard / interactions=0
 Jötunn / Frozen-Fjord-Hard / interactions=0
 Jötunn / Restless-Ridge / interactions=1
 Jötunn / Restless-Ridge-Hard / any interactions
-Jötunn / Magnetic-Monopole-Hard / interactions=0
 Jötunn / Grand-Garden-Hard / any interactions
 Jötunn / Cyber-Castle / interactions=0
 Jötunn / Cyber-Castle-Hard / interactions=0
@@ -229,7 +223,6 @@ Jötunn / Pristine-Purgatory / interactions=0
 Jötunn / Sparkling-Shrine / interactions=0
 Jötunn / Sparkling-Shrine-Hard / any interactions
 Candy / Glacial-Gorge-Hard / interactions=0
-Candy / Humongous-Hollow-Hard / interactions=0
 Candy / Frozen-Fjord / interactions=0
 Candy / Frozen-Fjord-Hard / interactions=0
 Candy / Restless-Ridge-Hard / interactions=0
@@ -269,7 +262,7 @@ Glob / Frozen-Fjord-Hard / interactions=0
 Glob / Grand-Garden-Hard / interactions=0
 Glob / Terrifying-Temple / interactions=0
 Glob / Vast-Void / any interactions
-Glob / Sparkling-Shrine / any interactions
+Glob / Sparkling-Shrine / interactions=0
 Glob / Sparkling-Shrine-Hard / any interactions
 Magno / Wacky-Wonderland-Hard / interactions=0
 Magno / Humongous-Hollow-Hard / interactions=0
@@ -320,7 +313,6 @@ Stella / Ominous-Occult / interactions=0
 Stella / Ominous-Occult-Hard / interactions=0
 Stella / Frozen-Fjord-Hard / interactions=0
 Stella / Restless-Ridge-Hard / interactions=0
-Stella / Magnetic-Monopole-Hard / interactions=0
 Stella / Burning-Bunker-Hard / interactions=0
 Stella / Grand-Garden-Hard / interactions=0
 Stella / Cyber-Castle-Hard / interactions=0
@@ -414,12 +406,11 @@ Factorb / Sparkling-Shrine / interactions=0
 Factorb / Sparkling-Shrine-Hard / any interactions
 Leono / Catastrophic-Core / interactions=0
 Leono / Shifting-Sands / interactions=0
-Leono / Dusty-Depths / any interactions
+Leono / Dusty-Depths / interactions=0
 Leono / Wacky-Wonderland / interactions=0
 Leono / Wacky-Wonderland-Hard / interactions=0
 Leono / Vicious-Valley-Hard / interactions=0
 Leono / Humongous-Hollow-Hard / interactions=0
-Leono / Elite-Expanse / interactions=0
 Leono / Elite-Expanse-Hard / any interactions
 Leono / Dangerous-District-Hard / any interactions
 Leono / Quiet-Quarry-Hard / interactions=0
