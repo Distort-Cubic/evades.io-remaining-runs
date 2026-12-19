@@ -1,8 +1,7 @@
-Magmax / Dusty-Depths / any interactions
+Magmax / Dusty-Depths / interactions=0
 Magmax / Cyber-Castle-Hard / any interactions
-Magmax / Sparkling-Shrine-Hard / interactions=0
 Rime / Shifting-Sands / interactions=0
-Rime / Dusty-Depths / any interactions
+Rime / Dusty-Depths / interactions=0
 Rime / Glacial-Gorge-Hard / any interactions
 Rime / Vicious-Valley-Hard / interactions=0
 Rime / Humongous-Hollow-Hard / interactions=1
@@ -25,7 +24,6 @@ Rime / Sparkling-Shrine / interactions=0
 Rime / Sparkling-Shrine-Hard / any interactions
 Morfe / Dusty-Depths / interactions=0
 Morfe / Wacky-Wonderland-Hard / interactions=0
-Morfe / Glacial-Gorge / interactions=0
 Morfe / Glacial-Gorge-Hard / interactions=0
 Morfe / Vicious-Valley-Hard / interactions=0
 Morfe / Dangerous-District-Hard / interactions=0
@@ -158,7 +156,6 @@ Reaper / Pristine-Purgatory / interactions=0
 Reaper / Sparkling-Shrine / interactions=0
 Reaper / Sparkling-Shrine-Hard / any interactions
 Rameses / Cyber-Castle-Hard / interactions=0
-Jolt / Shifting-Sands / interactions=0
 Jolt / Dusty-Depths / any interactions
 Jolt / Glacial-Gorge-Hard / interactions=0
 Jolt / Elite-Expanse-Hard / interactions=0
@@ -226,7 +223,7 @@ Candy / Glacial-Gorge-Hard / interactions=0
 Candy / Frozen-Fjord / interactions=0
 Candy / Frozen-Fjord-Hard / interactions=0
 Candy / Restless-Ridge-Hard / interactions=0
-Candy / Cyber-Castle-Hard / any interactions
+Candy / Cyber-Castle-Hard / interactions=0
 Candy / Vast-Void / any interactions
 Candy / Sparkling-Shrine-Hard / any interactions
 Mirage / Catastrophic-Core / interactions=0
@@ -281,7 +278,6 @@ Ignis / Catastrophic-Core / interactions=0
 Ignis / Shifting-Sands / interactions=0
 Ignis / Dusty-Depths / interactions=0
 Ignis / Wacky-Wonderland-Hard / interactions=0
-Ignis / Glacial-Gorge / interactions=0
 Ignis / Glacial-Gorge-Hard / interactions=0
 Ignis / Vicious-Valley-Hard / interactions=0
 Ignis / Humongous-Hollow-Hard / interactions=0
@@ -333,7 +329,7 @@ Mortuus / Lonely-Laboratory / interactions=0
 Mortuus / Ancient-Abyss / interactions=0
 Mortuus / Vast-Void / interactions=0
 Mortuus / Sparkling-Shrine-Hard / interactions=0
-Cybot / Dusty-Depths / any interactions
+Cybot / Dusty-Depths / interactions=0
 Cybot / Restless-Ridge-Hard / interactions=0
 Cybot / Cyber-Castle-Hard / interactions=0
 Cybot / Vast-Void / any interactions
@@ -344,7 +340,6 @@ Echelon / Peculiar-Pyramid-Hard / interactions=1
 Echelon / Dusty-Depths / interactions=0
 Echelon / Wacky-Wonderland / interactions=0
 Echelon / Wacky-Wonderland-Hard / interactions=0
-Echelon / Glacial-Gorge / interactions=0
 Echelon / Glacial-Gorge-Hard / interactions=0
 Echelon / Vicious-Valley-Hard / any interactions
 Echelon / Humongous-Hollow-Hard / any interactions
@@ -410,7 +405,6 @@ Leono / Dusty-Depths / interactions=0
 Leono / Wacky-Wonderland / interactions=0
 Leono / Wacky-Wonderland-Hard / interactions=0
 Leono / Vicious-Valley-Hard / interactions=0
-Leono / Humongous-Hollow-Hard / interactions=0
 Leono / Elite-Expanse-Hard / any interactions
 Leono / Dangerous-District-Hard / any interactions
 Leono / Quiet-Quarry-Hard / interactions=0
