@@ -207,7 +207,6 @@ Jötunn / Quiet-Quarry-Hard / any interactions
 Jötunn / Ominous-Occult / interactions=0
 Jötunn / Ominous-Occult-Hard / interactions=0
 Jötunn / Frozen-Fjord-Hard / interactions=0
-Jötunn / Restless-Ridge / interactions=1
 Jötunn / Restless-Ridge-Hard / any interactions
 Jötunn / Grand-Garden-Hard / any interactions
 Jötunn / Cyber-Castle / interactions=0
@@ -263,7 +262,6 @@ Glob / Sparkling-Shrine / interactions=0
 Glob / Sparkling-Shrine-Hard / any interactions
 Magno / Wacky-Wonderland-Hard / interactions=0
 Magno / Humongous-Hollow-Hard / interactions=0
-Magno / Elite-Expanse-Hard / interactions=0
 Magno / Dangerous-District-Hard / interactions=0
 Magno / Frozen-Fjord / interactions=0
 Magno / Frozen-Fjord-Hard / interactions=0
@@ -300,7 +298,6 @@ Ignis / Sparkling-Shrine / interactions=0
 Ignis / Sparkling-Shrine-Hard / interactions=0
 Stella / Catastrophic-Core / interactions=0
 Stella / Dusty-Depths / interactions=0
-Stella / Wacky-Wonderland-Hard / interactions=0
 Stella / Glacial-Gorge-Hard / interactions=0
 Stella / Vicious-Valley-Hard / interactions=0
 Stella / Dangerous-District-Hard / interactions=0
@@ -402,7 +399,6 @@ Factorb / Sparkling-Shrine-Hard / any interactions
 Leono / Catastrophic-Core / interactions=0
 Leono / Shifting-Sands / interactions=0
 Leono / Dusty-Depths / interactions=0
-Leono / Wacky-Wonderland / interactions=0
 Leono / Wacky-Wonderland-Hard / interactions=0
 Leono / Vicious-Valley-Hard / interactions=0
 Leono / Elite-Expanse-Hard / any interactions
